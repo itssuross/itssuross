@@ -24,43 +24,6 @@ Most of my personal software is built without third-party dependencies.
 When contributing to other projects, I work with whatever language
 and tooling the project uses.
 
-## Swift Projects
-
-### [Axiom](https://github.com/itssuross/axiom)
-
-A native macOS code editor built with Swift, AppKit, CoreText, and Metal.
-
-Features a UTF-8 rope text buffer, GPU-accelerated text rendering,
-multi-cursor editing, syntax highlighting, language server integration,
-and workspace navigation. Built specifically for Apple Silicon without
-third-party dependencies.
-
-### [Vesper](https://github.com/itssuross/vesper)
-
-A native macOS terminal file explorer written in Swift.
-
-Designed with Ghostty in mind, featuring fuzzy navigation, asynchronous
-file previews, incremental terminal rendering, APFS copy-on-write
-operations, and native filesystem APIs.
-
-### [Kestrel](https://github.com/itssuross/kestrel)
-
-An ARM64 hypervisor for Apple Silicon built with Swift and Apple's
-Hypervisor.framework.
-
-Supports Linux and UEFI firmware, multicore guest execution, virtual
-interrupt controllers, VirtIO devices, and remote GDB debugging.
-
-Available through [GitHub Releases](https://github.com/itssuross/kestrel/releases)
-and [Homebrew](https://github.com/itssuross/homebrew-tap).
-
-## Systems Projects
-
-| Project | Language | Description |
-| :--- | :--- | :--- |
-| [Aegis](https://github.com/itssuross/aegis) | Rust & Assembly | Bare-metal ARM64 kernel with SMP, isolated userspace, virtual memory, persistent storage, and networking. |
-| [Talos](https://github.com/itssuross/talos) | AArch64 Assembly | Operating system kernel and standalone userspace programs implemented entirely in assembly. |
-
 ## Technical Interests
 
 - Swift, AppKit, Metal, CoreText, and native Apple frameworks
