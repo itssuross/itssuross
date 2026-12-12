@@ -32,16 +32,6 @@ and tooling the project uses.
 - Hardware virtualization, concurrency, and memory management
 - Programming language design and compiler implementation
 
-## Open Source
-
-I contribute to existing projects regardless of their technology stack.
-
-My contributions to [Atrium](https://github.com/itssljk/atrium)
-include accessibility improvements, keyboard navigation, asynchronous
-state management, and settings validation.
-
-[View merged contributions](https://github.com/itssljk/atrium/pulls?q=is%3Apr+is%3Amerged+author%3Aitssuross)
-
 ---
 
 <sub>Swift first. Rust and Assembly when the problem calls for them.</sub>
